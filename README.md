@@ -39,5 +39,4 @@ java -cp target/football-multiplayer-java-1.0.0.jar net.footy.client.ClientMain 
 
 ## Development Update
 
-Created feature/player-controls branch for demonstrating
-feature development and Git branch management.
+Developer B: Improved the football game user interface.
