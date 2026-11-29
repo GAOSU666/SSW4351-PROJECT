@@ -37,6 +37,9 @@ java -cp target/football-multiplayer-java-1.0.0.jar net.footy.client.ClientMain 
 - Physics/logic are simplified for learning purposes.
 - Tweak constants in `GameConstants` to change feel (speed, friction, kick power, sizes).
 
+
 ## Development Update
+
+Developer A: Updated the player movement controls.
 
 Developer B: Improved the football game user interface.
