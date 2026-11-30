@@ -16,9 +16,12 @@ import javafx.stage.Stage;
 
 public class ClientMain extends Application {
 
-    private static String host = "localhost";
-    private static int port = 5556;
+private static String host = "localhost";
+private static int port = 5556;
 
+// Interval between player input updates in milliseconds.
+private static final int INPUT_INTERVAL_MS = 50;
+    
     private final InputModel input1 = new InputModel();
     private final InputModel input2 = new InputModel();
 
@@ -155,7 +158,7 @@ public class ClientMain extends Application {
                 sendInput(out1, input1, 1);
                 sendInput(out2, input2, 2);
 
-                Thread.sleep(50);
+           Thread.sleep(INPUT_INTERVAL_MS);
             }
 
         } catch (InterruptedException ignored) {}
