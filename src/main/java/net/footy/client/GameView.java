@@ -75,6 +75,10 @@ public class GameView extends BorderPane {
         // P2 (red)
         g.setFill(Color.web("#ef4444"));
         g.fillOval(p2x-PLAYER_RADIUS, p2y-PLAYER_RADIUS, PLAYER_RADIUS*2, PLAYER_RADIUS*2);
+        g.setFill(Color.WHITE);
+        g.setFont(Font.font(14));
+        g.fillText("P1", p1x - 8, p1y - PLAYER_RADIUS - 4);
+        g.fillText("P2", p2x - 8, p2y - PLAYER_RADIUS - 4);
         // ball (white)
         g.setFill(Color.WHITE);
         g.fillOval(ballX-BALL_RADIUS, ballY-BALL_RADIUS, BALL_RADIUS*2, BALL_RADIUS*2);
