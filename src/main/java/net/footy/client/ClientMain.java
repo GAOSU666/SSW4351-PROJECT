@@ -1,5 +1,5 @@
 
-package net.footy.client;
+package net.footy.client;  // this is the package name for the client-side code of the football game application
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
