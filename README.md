@@ -44,4 +44,9 @@ Developer A: Updated the player movement controls.
 
 Developer B: Improved the football game user interface.
 
-## Merge Conflict Demonstration  Project Status: Initial Version
+
+## Merge Conflict Demonstration
+
+Project Status: Updated User Interface
+
+Developer A also updated the project status.
